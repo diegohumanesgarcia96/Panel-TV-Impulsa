@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-26",
+ "actualizado": "2026-11-30",
  "zonas": [
   {
    "zona": "Madrid",
@@ -9,7 +9,7 @@
      "localidad": "Rivas-Vaciamadrid",
      "viviendas": 39,
      "vendidas": 38,
-     "fase": "En obra · 89 %",
+     "fase": "En obra · 95 %",
      "cls": "ok",
      "obra": true,
      "espera": false,
