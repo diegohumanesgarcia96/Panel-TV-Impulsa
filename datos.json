@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-02",
  "zonas": [
   {
    "zona": "Madrid",
@@ -313,8 +313,8 @@
    "pe": 207,
    "ventas": 75,
    "obra_viv": 68,
-   "obra_pct": 16,
-   "estado": "T1 en obra · 16 %",
+   "obra_pct": 18,
+   "estado": "T1 en obra · 18 %",
    "maps": "https://www.google.com/maps?cid=11262495475843225376",
    "maps_precision": "exacta",
    "entrega": "2027-10",
