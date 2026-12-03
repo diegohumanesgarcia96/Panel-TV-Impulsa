@@ -83,3 +83,10 @@ Los paneles se consideran definitivos. Cualquier cambio (diseño, texto o dato) 
 - 26/11/2026 14:20: acta definitiva de coordinadores 25/11 → 8 objetivos (nuevo: Getafe NB43, compra de 1 garaje + obras para la primera ocupación; Los Molinos II añade "contrato CEOS"). Con 8 objetivos el vertical de Madrid se pasaba 5 px: `ajustaHitos` añade `body.cmpv` (filas de objetivos algo más juntas) solo si sigue sin caber tras quitar hitos. El horizontal de Madrid queda con 3 fechas de agenda en 16:9 (reserva ya prevista en `ajustaLat`). Auditado: 0 fallos.
 - 30/11/2026: Rivas RU1 obra al 95 % (dato de Virginia Molinero, 95,01 %). Auditado.
 - 02/12/2026: Danubio, obra Torre 1 al 18 % (informe técnico de noviembre, corte 30/11). Auditado.
+
+## 03/12/2026 · Acta de coordinadores 02/12
+- Ventas: Catedral 28/95, Valdecarros 42/52. Grupo 451 vendidas (345 ESP + 106 COL).
+- Objetivos (8): sale «Valdecarros · pagar el 20 %» (pago a Azora realizado) y entra «Ahijones · formalizar la escisión y constituir la nueva cooperativa» (ene 2027); Los Molinos II pasa a «financiación + contrato CEOS + inicio de obras» (8 ene); NB43 añade «acuerdo garaje 1». Fuente: Acta 02/12.
+- Agenda: CFO RU1 3 dic; visitas de cortesía RU1 21-22 dic; avales RU2 24 dic; reunión Neinor 15 dic; licencia Molinos II recibida 30 nov e inicio de obra 8 ene; depósitos notariales (Molinos II 18/5/27, Valdecarros 28/5/27, Montecillos 25/6/27, Ahijones 30/7/27); informe anual y vacaciones pendientes 31 ene.
+- Del acta de Madrid no se toma nada de Colombia.
+- Auditoría: fun, ob3, audE, rob, br4, lzd, ori4 y rs, 0 fallos, más captura revisada. El objetivo de NB43 se acortó para que el vertical de 720x1280 no desbordara 7 px.
