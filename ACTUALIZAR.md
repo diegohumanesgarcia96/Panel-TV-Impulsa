@@ -91,3 +91,4 @@ Los paneles se consideran definitivos. Cualquier cambio (diseño, texto o dato) 
 - Del acta de Madrid no se toma nada de Colombia.
 - Auditoría: fun, ob3, audE, rob, br4, lzd, ori4 y rs, 0 fallos, más captura revisada. El objetivo de NB43 se acortó para que el vertical de 720x1280 no desbordara 7 px.
 - 09/12/2026: acta de coordinadores 09/12. Valdecarros 43/52 (grupo 452 vendidas); Arcosur E-38 pasa a "En negociación" (Sacyr ha recibido otra oferta); objetivo e inicio de obra de Los Molinos II al 11/01/2027; agenda: reunión Avintia 10/12, acta de recepción RU1 14/12, firma de poderes 14/12, venta de garajes 17/12, asamblea Junta de Compensación de Arcosur 21/12, visitas de cortesía 21, 22 y 28/12, no laborables 24 y 31/12. Auditado (12 pantallas, 0 fallos).
+- 09/12/2026 14:17: Rivas RU1 39/39, todas vendidas (dato de Diego). Grupo 453 vendidas. Auditado.
