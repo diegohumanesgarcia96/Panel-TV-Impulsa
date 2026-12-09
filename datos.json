@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-09",
  "zonas": [
   {
    "zona": "Madrid",
@@ -90,7 +90,7 @@
      "nombre": "Valdecarros · Vescoop",
      "localidad": "Madrid · Valdecarros",
      "viviendas": 52,
-     "vendidas": 42,
+     "vendidas": 43,
      "fase": "Comercialización",
      "cls": "",
      "obra": false,
@@ -137,7 +137,7 @@
      "localidad": "Zaragoza · Arcosur",
      "viviendas": 174,
      "vendidas": 0,
-     "fase": "Oferta aceptada",
+     "fase": "En negociación",
      "cls": "",
      "obra": false,
      "espera": false,
@@ -451,9 +451,27 @@
   },
   {
    "fecha": "2026-12-03",
-   "hito": "Emisión del CFO de Rivas RU1 (retrasado 1 mes)",
+   "hito": "Emisión del CFO de Rivas RU1 (pendiente de visar)",
    "ambito": "Rivas RU1",
    "tipo": "Obra"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hito": "Reunión con Avintia: liquidación de Rivas RU1",
+   "ambito": "Rivas RU1",
+   "tipo": "Obra"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hito": "Acta de recepción y seguro decenal de Rivas RU1",
+   "ambito": "Rivas RU1",
+   "tipo": "Obra"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hito": "Firma de poderes de sociedades del grupo",
+   "ambito": "Grupo",
+   "tipo": "Jurídico"
   },
   {
    "fecha": "2026-12-15",
@@ -462,16 +480,34 @@
    "tipo": "Promoción"
   },
   {
+   "fecha": "2026-12-17",
+   "hito": "Firma de la venta de 7 garajes del grupo",
+   "ambito": "Grupo",
+   "tipo": "Comercial"
+  },
+  {
    "fecha": "2026-12-21",
-   "hito": "Visitas de cortesía Rivas RU1 (21 y 22 de diciembre)",
+   "hito": "Visitas de cortesía Rivas RU1 (21, 22 y 28 de diciembre)",
    "ambito": "Rivas RU1",
    "tipo": "Comercial"
+  },
+  {
+   "fecha": "2026-12-21",
+   "hito": "Asamblea de la Junta de Compensación de Arcosur",
+   "ambito": "Zaragoza",
+   "tipo": "Urbanismo"
   },
   {
    "fecha": "2026-12-24",
    "hito": "Vencen 2 avales de RU2 (> 300 k€ cada uno)",
    "ambito": "RU2 · Jurídico",
    "tipo": "Jurídico"
+  },
+  {
+   "fecha": "2026-12-24",
+   "hito": "No laborables: 24 y 31 de diciembre",
+   "ambito": "RRHH",
+   "tipo": "Interno"
   },
   {
    "fecha": "2026-12-30",
@@ -486,7 +522,7 @@
    "tipo": "Urbanismo"
   },
   {
-   "fecha": "2027-01-08",
+   "fecha": "2027-01-11",
    "hito": "Inicio de obra de Los Molinos II",
    "ambito": "Molinos II",
    "tipo": "Obra",
@@ -585,7 +621,7 @@
   }
  ],
  "objetivos": {
-  "fuente": "Acta de coordinadores 02/12/2026",
+  "fuente": "Acta de coordinadores 09/12/2026",
   "lista": [
    {
     "ambito": "Brunete Lote 3",
@@ -598,7 +634,7 @@
    {
     "ambito": "Los Molinos II",
     "texto": "Financiación + contrato CEOS + inicio de obras",
-    "fecha": "2027-01-08"
+    "fecha": "2027-01-11"
    },
    {
     "ambito": "Canal 65",
