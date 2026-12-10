@@ -94,3 +94,4 @@ Los paneles se consideran definitivos. Cualquier cambio (diseño, texto o dato) 
 - 09/12/2026 14:17: Rivas RU1 39/39, todas vendidas (dato de Diego). Grupo 453 vendidas. Auditado.
 
 - 10/12/2026: Brunete Lote 3 pasa de 108 a 105 viviendas (dato confirmado por Diego: el proyecto ampliado es de 105). Total grupo 2.287.
+- 10/12/2026 11:23: avance de obra (dato de Francisco): Rivas RU1 100 % (antes 95), Los Molinos I 32,61 % (antes 29,5), Los Montecillos 6,38 % (antes 3,7).
